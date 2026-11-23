@@ -1,0 +1,12 @@
+{
+  // Config 1 of 2: the container every Code-Together and Lab uses.
+  // Small, fast, no graphics. Verify this one first.
+  "name": "1. Plain C++ (every CT and Lab)",
+  "image": "mcr.microsoft.com/devcontainers/cpp:1-ubuntu-24.04",
+  "containerEnv": { "CC": "gcc-13", "CXX": "g++-13" },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.cpptools", "ms-vscode.cmake-tools", "twxs.cmake"]
+    }
+  }
+}
